@@ -1,9 +1,7 @@
 # MediaInfo.DotNetWrapper
 A C# .NET Wrapper for the [MediaInfo.Native](https://www.nuget.org/packages/MediaInfo.Native/) and [MediaInfo.dll](https://mediaarea.net/en/MediaInfo/Download/Windows)
 
-[![Build status](https://ci.appveyor.com/api/projects/status/0fb53mu4p186got3?svg=true)](https://ci.appveyor.com/project/StefH/mediainfo-dotnetwrapper)
-
-[![NuGet Badge](https://buildstats.info/nuget/Mediainfo.DotNetWrapper)](https://www.nuget.org/packages/Mediainfo.DotNetWrapper)
+[![NuGet Badge](https://shields.io/nuget/v/Mediainfo.DotNetWrapper)](https://www.nuget.org/packages/Mediainfo.DotNetWrapper)
 
 Supported frameworks are
 - .NET 3.5

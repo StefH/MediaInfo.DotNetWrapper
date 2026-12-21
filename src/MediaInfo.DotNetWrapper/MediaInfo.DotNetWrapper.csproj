@@ -2,9 +2,9 @@
 
   <PropertyGroup>
     <Description>MediaInfo.DotNetWrapper is a wrappper for the MediaInfo.dll (https://mediaarea.net/en/MediaInfo). MediaInfo is a convenient unified display of the most relevant technical and tag data for video and audio files.</Description>
-    <Copyright>Copyright (C) 2016-2017 Stef Heyenrath</Copyright>
+    <Copyright>Copyright (C) Stef Heyenrath</Copyright>
     <AssemblyTitle>MediaInfo.DotNetWrapper</AssemblyTitle>
-    <VersionPrefix>1.0.7.0</VersionPrefix>
+    <Version>1.0.8.0</Version>
     <Authors>Yaroslav V Tatarenko;Stef Heyenrath</Authors>
     <TargetFrameworks>net35;net40;netstandard1.3</TargetFrameworks>
     <AssemblyName>MediaInfo.DotNetWrapper</AssemblyName>
